@@ -1,31 +1,26 @@
-# Huffman File Compressor
+### Huffman File Compressor
 
 A C++ implementation of the Huffman coding algorithm for lossless file compression.
 
-## Compilation
+### Compilation
 
 ```bash
 ./qcompress.sh
 ```
 
-## Usage
+### Usage
 
 ```bash
-# Compress a file
-./qcompress_exe -c filename.txt
-
-# Decompress a file  
-./qcompress_exe -d filename.huff
-
-# Show help
-./qcompress_exe -h
+./qcompress -c filename.txt
+./qcompress -d filename.huff
+./qcompress -h  # for help
 ```
 
-## Performance
+### Performance
 
 Compression efficiency depends on the input data. Example:
 - **100MB text file**: ~36% compression ratio
 
-## Presentation
+### Presentation
 
 **Video presentation**: [(LINK)](https://youtu.be/V-G-TdFSyks)
