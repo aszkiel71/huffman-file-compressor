@@ -1,5 +1,7 @@
 ### Huffman File Compressor
 (One day I will rewrite code with multithreading)
+
+
 A C++ implementation of the Huffman coding algorithm for lossless file compression.
 
 ### Compilation
